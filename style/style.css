@@ -22,6 +22,10 @@
     border: none;
     box-shadow: 2px 2px 20px #aa456a;
 }
+.btn:hover{
+    background-color: darkolivegreen;
+    color: #E02C6D;
+}
 /* nav releted style here */
 .nav-container{
     max-width: 1200px;
@@ -40,6 +44,7 @@
     align-items: center;
     cursor: pointer;
 }
+
 .nav-item ul{
     display: flex;
     gap: 34px;
@@ -52,9 +57,12 @@
     list-style: none;
     background-color: rgb(233, 232, 232);
 }
+.nav-item li:hover{
+    background-color: rgb(227, 191, 245);
+    color: lightcoral;
+}
 .nav-item li a{
     text-decoration: none;
-    
 }
 /* bannar releted style */
 .bannar-container{
@@ -112,6 +120,9 @@
     padding: 15px;
     box-shadow: 3px 3px 20px rgb(141, 141, 233);
     cursor: pointer;
+}
+.products:hover{
+    background-color:rgb(191, 241, 225);
 }
 .products.img{
     width: 100%;
@@ -209,7 +220,13 @@
     border-radius: 50%;
     background-color: gray;
     margin: 10px;
+    cursor: pointer;
 }
+.footer-content i:hover{
+background-color: wheat;
+color: black;
+}
+
 @media screen and (max-width:576px){
     .nav-container{
     display: flex;
